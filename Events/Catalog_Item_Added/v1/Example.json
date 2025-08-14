@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "eventType": "CatalogItemAdded",
+  "timestamp": "2025-08-13T10:20:30Z",
+  "data": {
+    "name": "Samsung Galaxy S25",
+    "description": "Latest Samsung flagship smartphone with advanced AI camera features.",
+    "category": "Mobile Phones",
+    "brand": "Samsung",
+    "slug": "samsung-galaxy-s25",
+    "detailUrl": "https://example.com/products/samsung-galaxy-s25"
+  }
+}
